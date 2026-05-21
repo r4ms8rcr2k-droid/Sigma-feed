@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="header">
+    <h1>Sigma-feed🔥</h1>
+    </header>
+    {% for item in entry %}
+    <div class="site">
+    <h2>{{ item.site}}</h2>
+    </div>
+
+    {% for article in item.articles %}
+    <div class="card">
+        <a href="{{ article.url  }}" target="_blank" rel="noopener noreferrer">
+            <h3>{{ article.title}}</h3>
+        </a>
+        <p>{{ article.summary | striptags | truncate(100) }}</p>
+        <p>{{ article.updated }}</p>
+        </div>
+
+{% endfor %}
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,31 @@
+body{
+ background-color: #313338;
+ font-family: Noto Sans JP; 
+ }
+ .card {
+    border: medium solid #00ff99; 
+    border-radius: 8px;
+    padding: 12px;
+    margin: 17px;
+    transition: transform 0.3s;
+    box-shadow: 0 0 8px #00ff99;
+    color: #ffffff;
+ }
+ .card:hover {
+    transform: translateY(-4px);
+ }
+ .card a {
+    text-decoration: none;
+    color: #ffffff
+ }
+ .site h2 {
+    color: #57f287;
+    font-size: 1.2rem;
+
+ }
+ .header h1 {
+    color: orangered;
+    text-shadow: 0 0 5px orangered, 0 0 20px orangered;
+    font-size: 2rem;
+   letter-spacing: 2px;    
+ }
